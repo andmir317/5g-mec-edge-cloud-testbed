@@ -1,0 +1,4 @@
+image,file_size_bytes,rpi_total_ms,aws_total_ms,aws_minus_rpi_total_ms,rpi_server_ms,aws_server_ms,rpi_network_ms,aws_network_ms,rpi_inference_ms,aws_inference_ms
+image_224.jpg,8435,125.21,159.61,34.4,112.77,101.13,12.44,58.48,111.01,99.51
+image_640.jpg,39082,134.05,167.55,33.5,115.81,103.45,18.24,64.09,109.6,97.25
+image_1280.jpg,105458,154.99,215.23,60.24,126.67,117.47,28.32,97.76,108.36,98.5

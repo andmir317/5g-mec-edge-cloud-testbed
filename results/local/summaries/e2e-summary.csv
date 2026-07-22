@@ -1,0 +1,14 @@
+filename,top1_class,confidence,file_size_bytes,connect_ms,end_to_end_ms,server_ms,transfer_overhead_ms,uploaded_bytes,http_code
+pexels-alex-andrews-271121-2295744.jpg,red_fox,0.8584,7031188,4.08,1810.13,591.48,1218.65,7031416,200
+pexels-inspiredimages-133459.jpg,Madagascar_cat,0.5952,1946697,4.86,764.09,366.83,397.26,1946919,200
+pexels-josiahfarrow-3396657.jpg,llama,0.4906,1289013,1.48,583.08,356.68,226.4,1289234,200
+pexels-laurathexplaura-3608263.jpg,giant_panda,0.9583,1237651,1.33,518.23,248.69,269.54,1237875,200
+pexels-monkeytactics-752035.jpg,ostrich,0.9495,750722,1.57,334.1,194.4,139.7,750943,200
+pexels-public-domain-pictures-41178.jpg,lion,0.988,1827111,1.38,652.13,323.77,328.36,1827340,200
+pexels-rasmussvinding-35435.jpg,brown_bear,0.9466,567318,1.37,280.88,158.64,122.24,567539,200
+pexels-roman-odintsov-11760851.jpg,tusker,0.4733,10966538,1.57,2579.89,799.56,1780.33,10966762,200
+pexels-roman-odintsov-12715260.jpg,macaw,0.8811,3398267,1.43,1217.58,660.55,557.03,3398491,200
+pexels-shotbyrain-3656870.jpg,ox,0.9765,3222594,1.42,930.16,389.71,540.45,3222813,200
+pexels-svetozar-milashevich-99573-1490908.jpg,golden_retriever,0.6698,1003038,1.4,575.27,389.38,185.89,1003273,200
+pexels-taryn-elliott-5146801.jpg,zebra,0.9377,887007,1.31,411.54,238.35,173.19,887229,200
+pexels-vera-hrishka-782796-3193155.jpg,Ibizan_hound,0.3035,919040,1.85,436.02,267.63,168.39,919268,200

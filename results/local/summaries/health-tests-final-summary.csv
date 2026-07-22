@@ -1,0 +1,3 @@
+metric,n,lan_mean_ms,lan_median_ms,fiveg_mean_ms,fiveg_median_ms,mean_diff_ms,median_diff_ms,diff_std_ms,ci95_lower_ms,ci95_upper_ms,relative_overhead_percent,cohens_dz,paired_t_statistic,paired_t_p_value,wilcoxon_statistic,wilcoxon_p_value,shapiro_w,shapiro_p_value
+connect,100,1.09992,0.999,1.47505,1.3895,0.37513,0.378,0.6710549008,0.241978149,0.508281851,34.10520765,0.5590153645,5.590153645,2.007970817e-07,349,7.329890433e-14,0.5780737996,1.681204546e-15
+total,100,3.18091,2.9405,3.78158,3.652,0.60067,0.717,1.162503369,0.370004111,0.831335889,18.88358992,0.5167038791,5.167038791,1.235580327e-06,528,6.587007572e-12,0.657458961,6.114962594e-14

@@ -1,0 +1,7 @@
+analysis_type,metric,path,n,mean_ms,median_ms,std_ms,mean_diff_ms,median_diff_ms,diff_std_ms,ci95_lower_ms,ci95_upper_ms,t_statistic,t_p_value,wilcoxon_statistic,wilcoxon_p_value
+descriptive,connect,LAN,100,1.09992,0.999,0.533712927,,,,,,,,,
+descriptive,connect,5G,100,1.47505,1.3895,0.3945926777,,,,,,,,,
+paired_difference,connect,5G-LAN,100,,,,0.37513,0.378,0.6710549008,0.241978149,0.508281851,5.590153645,2.007970817e-07,349,7.329890433e-14
+descriptive,total,LAN,100,3.18091,2.9405,0.9971910964,,,,,,,,,
+descriptive,total,5G,100,3.78158,3.652,0.5178583945,,,,,,,,,
+paired_difference,total,5G-LAN,100,,,,0.60067,0.717,1.162503369,0.370004111,0.831335889,5.167038791,1.235580327e-06,528,6.587007572e-12

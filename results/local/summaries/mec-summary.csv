@@ -1,0 +1,14 @@
+filename,top1_class,confidence,preprocessing_ms,inference_ms,total_server_ms,cpu_percent,process_ram_mb,system_ram_percent,temperature_c
+pexels-alex-andrews-271121-2295744.jpg,red_fox,0.8584,481.58,111.46,595.56,27.7,625.98,12.1,49.6
+pexels-inspiredimages-133459.jpg,Madagascar_cat,0.5952,258.73,107.22,366.9,29.98,648.19,11.4,49.6
+pexels-josiahfarrow-3396657.jpg,llama,0.4906,264.25,107.08,372.08,30.24,636.98,11.0,49.05
+pexels-laurathexplaura-3608263.jpg,giant_panda,0.9583,159.55,110.0,270.3,32.37,636.47,10.3,49.05
+pexels-monkeytactics-752035.jpg,ostrich,0.9495,126.22,126.56,253.34,31.58,640.94,10.3,48.5
+pexels-public-domain-pictures-41178.jpg,lion,0.988,237.91,107.08,345.87,30.36,641.58,11.1,50.15
+pexels-rasmussvinding-35435.jpg,brown_bear,0.9466,69.82,118.46,188.72,33.12,670.05,9.9,49.6
+pexels-roman-odintsov-11760851.jpg,tusker,0.4733,722.18,108.11,834.07,27.28,651.0,12.4,49.6
+pexels-roman-odintsov-12715260.jpg,macaw,0.8811,596.64,110.96,708.97,27.5,651.61,12.3,49.05
+pexels-shotbyrain-3656870.jpg,ox,0.9765,308.53,107.13,417.01,29.38,651.61,11.9,46.85
+pexels-svetozar-milashevich-99573-1490908.jpg,golden_retriever,0.6698,306.66,107.12,414.34,30.17,654.23,12.0,47.4
+pexels-taryn-elliott-5146801.jpg,zebra,0.9377,155.91,105.76,262.15,31.47,652.69,10.7,47.4
+pexels-vera-hrishka-782796-3193155.jpg,Ibizan_hound,0.3035,176.69,109.05,286.27,32.31,654.16,11.1,47.95

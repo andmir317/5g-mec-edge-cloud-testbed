@@ -1,0 +1,24 @@
+=== NETWORK NAMESPACE ===
+ue-ns (id: 0)
+
+=== HOST VETH ===
+veth-host@if5    UP             10.200.1.1/24 fe80::b0b0:38ff:fe64:a0df/64 
+
+=== UE INTERFACES ===
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+uesimtun0        UNKNOWN        10.45.0.3/24 fe80::88d:be0d:5a05:dbb/64 
+veth-ue@if6      UP             10.200.1.2/24 fe80::4a0:aaff:fe00:f2b/64 
+
+=== UE ROUTES ===
+default via 10.200.1.1 dev veth-ue 
+10.45.0.0/24 dev uesimtun0 proto kernel scope link src 10.45.0.3 
+10.200.1.0/24 dev veth-ue proto kernel scope link src 10.200.1.2 
+192.168.1.116 dev uesimtun0 scope link 
+
+=== IPv4 FORWARDING ===
+net.ipv4.ip_forward = 1
+
+=== NAT POSTROUTING ===
+Chain POSTROUTING (policy ACCEPT 5116 packets, 1435K bytes)
+num   pkts bytes target     prot opt in     out     source               destination         
+1       32  1920 MASQUERADE  0    --  *      enp4s0  10.45.0.0/16         0.0.0.0/0           

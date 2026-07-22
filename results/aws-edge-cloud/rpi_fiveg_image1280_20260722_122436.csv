@@ -1,0 +1,11 @@
+measurement,filename,file_size_bytes,prediction,confidence,preprocessing_time_ms,inference_time_ms,total_server_time_ms,total_request_time_ms,estimated_network_client_time_ms,cpu_usage_percent,process_ram_mb,system_ram_percent,temperature_c
+1,image_1280.jpg,105458,airliner,0.8379,17.97,108.56,126.84,162.08,35.24,41.39,624.67,9.1,47.4
+2,image_1280.jpg,105458,airliner,0.8379,17.98,110.03,128.35,157.28,28.93,38.96,627.94,9.2,47.95
+3,image_1280.jpg,105458,airliner,0.8379,18.03,109.63,127.97,154.37,26.4,39.07,635.67,9.3,47.95
+4,image_1280.jpg,105458,airliner,0.8379,18.06,108.52,126.88,154.76,27.88,37.44,632.27,9.3,47.4
+5,image_1280.jpg,105458,airliner,0.8379,18.04,107.2,125.54,153.19,27.65,41.82,622.3,9.4,47.95
+6,image_1280.jpg,105458,airliner,0.8379,17.98,110.8,129.08,155.07,25.99,36.8,619.11,9.4,47.95
+7,image_1280.jpg,105458,airliner,0.8379,17.91,107.06,125.26,152.16,26.9,39.92,619.17,9.3,48.5
+8,image_1280.jpg,105458,airliner,0.8379,18.0,106.03,124.33,153.7,29.37,40.22,619.17,9.3,49.05
+9,image_1280.jpg,105458,airliner,0.8379,18.16,107.65,126.09,152.24,26.15,39.66,627.89,9.3,47.95
+10,image_1280.jpg,105458,airliner,0.8379,17.99,108.11,126.4,155.05,28.65,35.6,619.45,9.2,47.4

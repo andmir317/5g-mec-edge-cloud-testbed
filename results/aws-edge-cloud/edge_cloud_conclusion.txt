@@ -1,0 +1,41 @@
+5G MEC EDGE–CLOUD COMPARISON
+
+Two paths originating from the same UE network namespace were compared:
+
+1. UE namespace → Open5GS/UERANSIM → Raspberry Pi 5 edge server
+2. UE namespace → Open5GS/UERANSIM → internet → AWS EC2 t3.small cloud server
+
+The same FastAPI application, MobileNetV2 model, and test images were used on both servers. Ten measurements were collected for each image after warming up the model.
+
+RESULTS
+
+image_224.jpg:
+- Raspberry Pi total: 125.21 ms
+- AWS total: 159.61 ms
+- AWS total-time increase: 34.40 ms
+- Raspberry Pi inference: 111.01 ms
+- AWS inference: 99.51 ms
+
+image_640.jpg:
+- Raspberry Pi total: 134.05 ms
+- AWS total: 167.55 ms
+- AWS total-time increase: 33.50 ms
+- Raspberry Pi inference: 109.60 ms
+- AWS inference: 97.25 ms
+
+image_1280.jpg:
+- Raspberry Pi total: 154.99 ms
+- AWS total: 215.23 ms
+- AWS total-time increase: 60.24 ms
+- Raspberry Pi inference: 108.36 ms
+- AWS inference: 98.50 ms
+
+CONCLUSION
+
+AWS EC2 t3.small executed MobileNetV2 inference approximately 10–12 ms faster than the Raspberry Pi 5. Nevertheless, the Raspberry Pi edge path achieved lower total request time for all three image sizes.
+
+The edge-path advantage was approximately 34 ms for the smaller images and increased to about 60 ms for the largest test image. This demonstrates that a remote cloud server can provide faster computation while still producing higher end-to-end latency because of the additional internet path and data-transfer time.
+
+The results support a central MEC principle: placing computation closer to the user reduces communication delay, particularly when larger inputs are transferred and rapid end-to-end response is important.
+
+The `estimated_network_client_time_ms` column is calculated as total client-observed time minus server time. It includes network transfer plus client and HTTP overhead and therefore does not represent pure network latency.

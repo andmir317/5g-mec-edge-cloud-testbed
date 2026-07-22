@@ -1,0 +1,80 @@
+5G MEC EXPERIMENT — RESULTS SUMMARY
+
+Number of tested images: 13
+Successful HTTP requests: 13/13
+
+Mean connection time: 1.93 ms
+Mean end-to-end time: 853.32 ms
+Mean MEC processing time: 383.51 ms
+Mean transfer and network overhead: 469.80 ms
+
+Minimum end-to-end time: 280.88 ms
+Maximum end-to-end time: 2579.89 ms
+
+Mean effective application throughput: 43.54 Mbps
+Minimum throughput: 36.74 Mbps
+Maximum throughput: 49.28 Mbps
+
+Correlation between image size and transfer time: 0.999
+
+Total accumulated end-to-end time: 11093.10 ms
+Weighted MEC processing share: 44.94%
+Weighted transfer and network-overhead share: 55.06%
+
+NETWORK-LATENCY ANALYSIS — 100 PAIRED /health MEASUREMENTS
+
+Successful LAN requests: 100/100
+Successful 5G requests: 100/100
+
+Connection time:
+- LAN mean: 1.100 ms
+- 5G mean: 1.475 ms
+- Mean difference 5G - LAN: 0.375 ms
+- 95% confidence interval: [0.242, 0.508] ms
+- Paired t-test: t = 5.5902, p = 2.008e-07
+- Wilcoxon signed-rank test: W = 349, p = 7.330e-14
+
+Total request time:
+- LAN mean: 3.181 ms
+- LAN median: 2.941 ms
+- 5G mean: 3.782 ms
+- 5G median: 3.652 ms
+- Mean difference 5G - LAN: 0.601 ms
+- Median difference: 0.717 ms
+- Standard deviation of the differences: 1.163 ms
+- 95% confidence interval: [0.370, 0.831] ms
+- Paired t-test: t = 5.1670, p = 1.236e-06
+- Wilcoxon signed-rank test: W = 528, p = 6.587e-12
+
+Sensitivity analysis without the first extreme pair:
+- Number of pairs: 99
+- Mean difference 5G - LAN: 0.678 ms
+- 95% confidence interval: [0.504, 0.852] ms
+- Paired t-test: t = 7.7372, p < 1e-08
+
+Conclusion:
+The 5G MEC path has a statistically significant but practically very small additional delay relative to the direct LAN path. The result remains stable after removing the first extreme measurement.
+
+RELATIVE OVERHEAD AND EFFECT SIZE
+
+Connection time:
+- Relative 5G overhead compared with LAN: 34.11%
+- Cohen's dz for paired measurements: 0.559
+
+Total request time:
+- Relative 5G overhead compared with LAN: 18.88%
+- Cohen's dz for paired measurements: 0.517
+
+Cohen's dz indicates a medium standardized effect size. However, the absolute increase in total time is only 0.601 ms, so the difference is statistically clear but practically very small. The high relative percentage is caused by the very small baseline LAN time.
+
+NORMALITY CHECK OF PAIRED DIFFERENCES
+
+Shapiro–Wilk test for the connection-time difference:
+- W = 0.578074
+- p = 1.681e-15
+
+Shapiro–Wilk test for the total-time difference:
+- W = 0.657459
+- p = 6.115e-14
+
+Both p-values are below 0.05, so the paired-difference distributions significantly deviate from normality. Therefore, the nonparametric Wilcoxon signed-rank test was used alongside the paired t-test. Both tests confirm a statistically significant increase in the 5G path time relative to the LAN path.

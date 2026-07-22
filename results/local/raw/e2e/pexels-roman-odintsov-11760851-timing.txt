@@ -1,0 +1,6 @@
+connection_time_s=0.001571
+start_transfer_time_s=0.009700
+total_time_s=2.579893
+uploaded_bytes=10966762
+downloaded_bytes=475
+http_code=200

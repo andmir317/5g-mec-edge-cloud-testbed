@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "5G MEC Edge–Cloud Testbed"
+type: software
+authors:
+  - family-names: "Andjelic"
+    given-names: "Miroslav"
+year: 2026
+license: MIT
+repository-code: "https://github.com/andmir317/5g-mec-edge-cloud-testbed"

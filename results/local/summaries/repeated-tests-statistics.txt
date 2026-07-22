@@ -1,0 +1,12 @@
+LAN AND 5G/OPEN5GS PATH COMPARISON
+
+Number of paired measurements: 10
+Mean difference 5G - LAN: -4.46 ms
+Median difference: -1.07 ms
+Standard deviation: 20.56 ms
+95% confidence interval: [-19.17, 10.25] ms
+t-statistic: -0.686
+p-value: 0.510
+
+Conclusion:
+At the 0.05 significance level, no statistically significant difference was found between the direct LAN path and the UERANSIM/Open5GS path. The additional network overhead was small compared with variations in transfer time, system load, and processing time on the MEC server.

@@ -1,0 +1,4 @@
+connection_time_s=0.004826
+total_time_s=0.684463
+uploaded_bytes=1827340
+http_code=200

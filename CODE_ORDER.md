@@ -46,4 +46,4 @@
 30. `python/05_aws_edge_cloud/30_network_latency_chart.py`
 31. `python/05_aws_edge_cloud/31_inference_time_chart.py`
 
-Programs 9–14, 16–22, and 24–31 were originally executed as inline Python blocks. They are stored here as standalone `.py` files to improve readability and reproducibility.
+Some Python code originally executed as inline blocks is provided here as standalone `.py` files for improved readability and reproducibility.

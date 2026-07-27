@@ -8,10 +8,13 @@ from PIL import Image
 import numpy as np
 import psutil
 import io
+import os
 import time
 
 
-app = FastAPI(title="Raspberry Pi MEC API")
+device_name = os.getenv("MEC_DEVICE_NAME", "Raspberry Pi 5")
+
+app = FastAPI(title="5G MEC Inference API")
 
 model = MobileNetV2(weights="imagenet")
 
@@ -36,7 +39,7 @@ def get_temperature():
 def home():
     return {
         "message": "MEC server is running",
-        "device": "Raspberry Pi 5",
+        "device": device_name,
         "model": "MobileNetV2",
     }
 

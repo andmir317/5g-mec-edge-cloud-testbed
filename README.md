@@ -49,7 +49,7 @@ The repository contains **31 confirmed Python programs**, arranged in the order 
 
 - Ubuntu 24.04
 - Open5GS 5G Core
-- UERANSIM UE and gNB
+- UERANSIM v3.3.0 UE and gNB
 - PLMN `999/70`, TAC `1`, S-NSSAI `sst: 1`
 - UE network namespace `ue-ns`
 - UE TUN interface `uesimtun0`, IP address `10.45.0.3`
@@ -79,6 +79,8 @@ python -m pip install -r requirements/server.txt
 From the repository root:
 
 ```bash
+export MEC_DEVICE_NAME="Raspberry Pi 5"  # Use "AWS EC2 t3.small" in the cloud scenario.
+
 uvicorn --app-dir python/01_server 02_main_fastapi_metrics:app \
   --host 0.0.0.0 \
   --port 8000
@@ -102,6 +104,10 @@ The files `03_client.py`, `05_benchmark_rpi.py`, and `23_benchmark_aws.py` conta
 - Effective throughput: 43.54 Mbps
 - Correlation between image size and transfer time: 0.999
 - Linear regression: R² = 0.997
+
+These exploratory local results and the final three-image edge–cloud benchmark
+were produced in separate experimental phases with different input sets and
+procedures. Their absolute latency values should not be compared directly.
 
 ## Paired `/health` measurements
 

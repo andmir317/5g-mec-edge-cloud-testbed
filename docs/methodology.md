@@ -18,6 +18,11 @@
 
 `estimated_network_client_time_ms` is calculated as total client-observed time minus total server time. It includes HTTP and client-side overhead and must not be interpreted as pure network latency.
 
+The exploratory local end-to-end dataset and the final three-image edge–cloud
+dataset were collected in separate experimental phases with different input
+sets and benchmark procedures. Their absolute latency values are reported for
+their respective phases and should not be compared directly.
+
 ## `/health` benchmark
 
 LAN and 5G measurements were paired by run number. For 100 pairs, the analysis calculated descriptive statistics, paired differences, a 95% confidence interval, a paired t-test, and a Wilcoxon signed-rank test.

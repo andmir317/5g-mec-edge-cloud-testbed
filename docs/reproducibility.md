@@ -1,5 +1,11 @@
 # Reproducibility
 
+## Recorded software environment
+
+- Ubuntu 24.04
+- UERANSIM v3.3.0
+- TensorFlow 2.21.0
+
 ## Local system startup order
 
 1. Start MongoDB.
